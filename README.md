@@ -34,7 +34,7 @@ Me gusta construir soluciones **simples, documentadas y con deploy** (Render / N
 ---
 
 ## 📫 Contacto
-[LinkedIn](https://www.linkedin.com/in/alex-gilberto-yucra-soto) · [GitHub](https://github.com/Alex17dev)
+[LinkedIn](https://www.linkedin.com/in/alex-gilberto-yucra-soto) · [GitHub](https://github.com/Alex17dev) · [Mail](st.alex.gilberto@gmail.com)
 
 ---
 
